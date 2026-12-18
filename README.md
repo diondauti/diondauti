@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="hero.svg" alt="dion dauti, machine learning and full stack developer, tirana, albania, beside an animated neural network with a forward pass running through it." width="100%">
+  <a href="https://github.com/diondauti"><img src="https://www.gitskins.com/api/section/hero?username=diondauti&theme=github-dark&style=aura" alt="Dion Dauti (@diondauti), machine learning and full stack developer in Tirana, Albania. Profile card with top languages." width="100%"></a>
 </p>
 
 <img src="assets/rules/about.svg" width="100%" alt="About">
@@ -27,6 +27,15 @@ I also build the web apps around those models, so a prediction becomes something
 <p align="center">
   <a href="https://github.com/diondauti/forest-fire-risk-prediction"><img src="assets/cards/forest-fire-risk-prediction.svg" width="49%" alt="forest-fire-risk-prediction: risk classifier served over FastAPI with a rule override."></a>
   <a href="https://github.com/diondauti/F1"><img src="assets/cards/F1.svg" width="49%" alt="F1: every Formula 1 race result since 1950, joined from an API and Wikipedia."></a>
+</p>
+
+<img src="assets/rules/activity.svg" width="100%" alt="GitHub activity">
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=diondauti&theme=github-dark&style=aura" alt="Languages across diondauti's repositories, mostly Python and Jupyter Notebook." width="100%">
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=diondauti&theme=github-dark&style=aura" alt="Contribution heatmap for diondauti over the last year." width="100%">
 </p>
 
 <br>
