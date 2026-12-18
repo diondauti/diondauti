@@ -101,8 +101,7 @@ def card(name, lang, langcolor, desc, metric):
 if __name__ == "__main__":
     out = []
     for slug, label in [("about", "about"),
-                        ("work", "selected work"),
-                        ("activity", "github activity")]:
+                        ("work", "selected work")]:
         out.append(write(f"rules/{slug}.svg", section(label)))
     for c in CARDS:
         out.append(write(f"cards/{c[0]}.svg", card(*c)))
